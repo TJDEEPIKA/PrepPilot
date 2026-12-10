@@ -1,0 +1,5 @@
+Alex Demo | Software Engineering Candidate
+Skills: Python, SQL, FastAPI, React, PostgreSQL, Docker, Git
+Project: Built a campus placement tracker with FastAPI and PostgreSQL for 400 synthetic student profiles.
+Project: Developed a React study planner that schedules spaced practice and visualizes topic mastery.
+Experience: Created automated tests and improved API response time by 30 percent in a class project.

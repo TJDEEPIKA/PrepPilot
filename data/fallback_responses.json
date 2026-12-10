@@ -1,0 +1,15 @@
+{
+  "coach": {
+    "strengths": ["You made an attempt and stated a starting approach."],
+    "gaps": ["Add one concrete example and explain why the approach works."],
+    "model_answer": "State the approach, explain why it works, then give a concrete example and its time or space cost.",
+    "coaching": "Good start. Make your reasoning explicit and finish with a concrete example.",
+    "next_micro_step": "Add one concrete example to your answer.",
+    "misconception_tags": []
+  },
+  "diagnostic": {
+    "feedback": "Add reasoning and an example to make your answer more complete.",
+    "misconceptions": []
+  },
+  "hint": "Start with the input and output, then outline a simple approach before optimizing."
+}
